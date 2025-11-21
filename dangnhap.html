@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Đăng Nhập</title>
+    <link rel="stylesheet" href="./CSS/dangnhap.css" />
+
+
+  </head>
+  <body>
+    <!-- Header -->
+    <img class="img_logo" src="./IMG/tải_xuống-removebg-preview (1).png" alt="">
+
+
+    <!-- Form đăng ký -->
+    <div class="container">
+      <form class="signup-form">
+        <h2>Đăng Nhập Tài Khoản</h2>
+
+        <div class="form-group">
+          <label for="username">Tên đăng nhập</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Nhập tên đăng nhập"
+            required
+          />
+        </div>
+
+
+
+        
+
+        <div class="form-group">
+          <label for="password">Mật khẩu</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Nhập mật khẩu"
+            required
+          />
+        </div>
+
+
+        
+
+        
+        <button type="submit" onclick="window.location.href = './index.html'">Đăng Nhập</button>
+        <p class="login-link">Chưa có tài khoản? <a href="./dangki.html">Đăng kí</a></p>
+        <p class="login-link">Quên mật khẩu? <a href="./quenMk.html">Tìm tài khoản</a></p>
+      </form>
+    </div>
+  </body>
+</html>

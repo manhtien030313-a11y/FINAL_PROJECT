@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang Chủ</title>
+    <link rel="stylesheet" href="./CSS/index.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="nav-container">
+        <div class="brand">
+          <img
+            class="img_logo"
+            src="./IMG/tải_xuống-removebg-preview (1).png"
+            alt="Logo"
+          />
+        </div>
+        <nav class="nav-links">
+          <a href="#introduction">Trang Chủ</a>
+          <a href="#Games">Games</a>
+          <a href="#review-rating">Đánh Giá</a>
+          <a href="#contact-section">Liên Hệ</a>
+          <a href="#pricing-section">Gói</a>
+          <a href="./dangnhap.html" class="login-btn">Đăng Nhập</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- BANNER -->
+    <section id="introduction" class="introduction">
+      <img
+        class="img_intro"
+        src="IMG/tải xuống.jpg"
+        alt="Giới thiệu Steam"
+      />
+      <div class="intro-text">
+        <h1 class="title">
+          Chào mừng đến với
+          <img src="./IMG/tải_xuống-removebg-preview (1).png" alt="Logo nhỏ" />
+        </h1>
+        <p class="textintro">
+          Nền tảng phân phối trò chơi điện tử hàng đầu — nơi bạn có thể mua, tải
+          xuống, chơi và kết nối với cộng đồng game thủ toàn cầu.
+        </p>
+      </div>
+    </section>
+
+    <!-- HISTORY -->
+    <section id="history" class="history">
+      <div class="container">
+        <h1>🎮 STEAM là gì? 🎮</h1>
+        <p>
+          Steam là một nền tảng phân phối trò chơi điện tử kỹ thuật số cho phép
+          người dùng mua, tải xuống, cài đặt và cập nhật trò chơi dễ dàng. Ngoài
+          ra, Steam còn cung cấp nhiều tính năng cộng đồng như danh sách bạn bè,
+          nhóm, trò chuyện và lưu trữ đám mây, giúp trải nghiệm chơi game của
+          bạn trở nên hoàn hảo hơn.
+        </p>
+      </div>
+    </section>
+
+    <!-- GAMES -->
+    <section id="Games" class="games-section">
+      <h1 class="header">✨ Game nổi bật ✨</h1>
+      <div class="gallery">
+        <div class="card">
+          <img src="./IMG/header.jpg" alt="Game 1" />
+          <h3>CSGO - Counter Strike 2</h3>
+          <p>
+            Trải nghiệm đấu trường bắn súng đỉnh cao, được yêu thích suốt hơn 20
+            năm. Counter-Strike 2 mang đến đồ họa và gameplay được nâng cấp mạnh
+            mẽ.
+          </p>
+          <button onclick="window.location.href = './CSGO.html'">
+            Xem thêm
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="./IMG/header (1).jpg" alt="Game 2" />
+          <h3>DOTA 2</h3>
+          <p>
+            Game MOBA huyền thoại với hàng trăm tướng, chiến thuật đa dạng và
+            cộng đồng đông đảo trên toàn cầu.
+          </p>
+          <button onclick="window.location.href = './DOTA2.html'">
+            Xem thêm
+          </button>
+        </div>
+
+        <div class="card">
+          <img src="./IMG/header (2).jpg" alt="Game 3" />
+          <h3>RUST</h3>
+          <p>
+            Cuộc chiến sinh tồn khốc liệt: Xây dựng, chiến đấu và sinh tồn giữa
+            thiên nhiên hoang dã và người chơi khác.
+          </p>
+          <button onclick="window.location.href = './RUST.html'">
+            Xem thêm
+          </button>
+        </div>
+      </div>
+
+      <div class="list_games">
+        <a href="./listgames.html">Thêm nhiều game nữa ⭆ ⭆</a>
+      </div>
+    </section>
+
+    <section id="review-rating" class="reviews-section">
+      <div class="reviews-container">
+        <h2 class="reviews-header">⭐ Đánh giá từ Người dùng</h2>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="reviewer-info">
+              <span class="reviewer-name">Jack-J97</span>
+              <span class="review-rating">★★★★★</span>
+            </div>
+            <p class="review-text">
+              "Trang web thiết kế rất đẹp, dễ sử dụng và các trò chơi thì vô
+              cùng hấp dẫn. Tôi đã có những giờ phút thư giãn tuyệt vời!"
+            </p>
+          </div>
+
+          <div class="review-card">
+            <div class="reviewer-info">
+              <span class="reviewer-name">Sơn Tùng-MTP</span>
+              <span class="review-rating">★★★★☆</span>
+            </div>
+            <p class="review-text">
+              "Giao diện tối màu rất dễ chịu, các thông tin lịch sử rõ ràng. Tuy
+              nhiên, tôi muốn có thêm nhiều lựa chọn ngôn ngữ hơn."
+            </p>
+          </div>
+
+          <div class="review-card">
+            <div class="reviewer-info">
+              <span class="reviewer-name">HIEUTHUHAI</span>
+              <span class="review-rating">★★★★★</span>
+            </div>
+            <p class="review-text">
+              "Phần giới thiệu lịch sử rất cuốn hút. Các game đều có chất lượng
+              đồ họa tốt. Chắc chắn sẽ giới thiệu cho bạn bè!"
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIP -->
+
+    <section id="pricing-section" class="pricing-section">
+      <div class="pricing-container">
+        <h2 class="pricing-header">
+          🚀 Nâng cấp Tài khoản - Khám phá không giới hạn
+        </h2>
+        <p class="pricing-intro">
+          Lựa chọn gói phù hợp với bạn để trải nghiệm đầy đủ các trò chơi và nội
+          dung lịch sử độc quyền.
+        </p>
+
+        <div class="pricing-grid">
+          <div class="pricing-card basic">
+            <h3>💸Cơ Bản💸</h3>
+            <p class="price">0đ<span class="per-month">/Tháng</span></p>
+            <p class="description">
+              Dành cho người dùng muốn trải nghiệm cơ bản.
+            </p>
+            <ul class="features-list">
+              <li>✓ Truy cập các game miễn phí</li>
+              <li>✓ Xem nội dung lịch sử cơ bản</li>
+              <li>✗ Không có nội dung độc quyền</li>
+              <li>✗ Có quảng cáo</li>
+            </ul>
+            <button class="select-btn current-plan">Đang sử dụng</button>
+          </div>
+
+          <div class="pricing-card premium popular">
+            <h3>👑Cao Cấp👑</h3>
+            <p class="price">199.000đ<span class="per-month">/Tháng</span></p>
+            <p class="description">
+              Trải nghiệm không giới hạn, không quảng cáo.
+            </p>
+            <ul class="features-list">
+              <li>✓ Toàn bộ game (Bao gồm độc quyền)</li>
+              <li>✓ Toàn bộ nội dung lịch sử (Chuyên sâu)</li>
+              <li>✓ **Hỗ trợ ưu tiên**</li>
+              <li>✓ Không có quảng cáo</li>
+            </ul>
+            <button class="select-btn">Đăng Ký Ngay</button>
+          </div>
+
+          <div class="pricing-card family">
+            <h3>💒Gia Đình💒</h3>
+            <p class="price">399.000đ<span class="per-month">/Tháng</span></p>
+            <p class="description">
+              Trải nghiệm Premium cho tối đa 5 thành viên.
+            </p>
+            <ul class="features-list">
+              <li>✓ Tất cả quyền lợi của gói Cao Cấp</li>
+              <li>✓ **Tối đa 5 tài khoản**</li>
+              <li>✓ Hỗ trợ ưu tiên 24/7</li>
+              <li>✓ Truy cập sớm nội dung mới</li>
+            </ul>
+            <button class="select-btn">Đăng Ký Ngay</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact-section" class="contact-section">
+      <div class="contact-container">
+        <h2 class="contact-header">✉️ Liên Hệ Với Chúng Tôi</h2>
+        <p class="contact-intro">
+          Bạn có câu hỏi, góp ý, hay muốn hợp tác? Hãy gửi tin nhắn cho chúng
+          tôi!
+        </p>
+
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Họ và Tên</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              placeholder="Nhập tên của bạn"
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              placeholder="Nhập địa chỉ email"
+            />
+          </div>
+          <div class="form-group">
+            <label for="message">Nội dung</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              required
+              placeholder="Viết nội dung tin nhắn"
+            ></textarea>
+          </div>
+          <button type="submit" class="send-btn">Gửi Tin Nhắn</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- footer -->
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+          <img
+            src="./IMG/tải_xuống-removebg-preview (1).png"
+            alt="Logo"
+            class="footer-logo"
+          />
+          <p class="copyright-text">
+            © 2024 Your Company. All Rights Reserved.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Liên kết nhanh</h4>
+          <ul>
+            <li><a href="#introduction">Trang chủ</a></li>
+            <li><a href="#Games">Trò chơi</a></li>
+            <li><a href="#history">Lịch sử</a></li>
+            <li><a href="#contact-section">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Theo dõi chúng tôi</h4>
+          <div class="social-links">
+            <a href="" class="social-icon" aria-label="Facebook">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+            <a href="" class="social-icon" aria-label="Twitter">
+              <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="" class="social-icon" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+          <p class="contact-details">Email: support@yourcompany.com</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

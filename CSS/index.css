@@ -1,0 +1,579 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background: linear-gradient(90deg, #0b2239, #0984e3);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 60px;
+}
+
+.img_logo {
+  height: 60px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 15px 25px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.nav-links a:hover {
+  background: #74b9ff;
+  color: #000;
+  border-radius: 6px;
+}
+
+.login-btn {
+  background: #0984e3;
+  border-radius: 6px;
+  margin-left: 10px;
+}
+
+/* ===== Banner ===== */
+.introduction {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.img_intro {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.intro-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  max-width: 800px;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 48px;
+  font-weight: 700;
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+}
+
+.title img {
+  height: 80px;
+  filter: drop-shadow(0 0 6px rgba(0, 0, 0, 0.5));
+}
+
+.textintro {
+  font-size: 18px;
+  margin-top: 20px;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+/* ===== History ===== */
+.history {
+  background-color: #1f2837;
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.history .container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.history h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #74b9ff;
+}
+
+.history p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #dfe6e9;
+}
+
+/* ===== Games Section ===== */
+.games-section {
+  background-color: #1f2837;
+  padding: 60px 100px;
+}
+
+.header {
+  color: #74b9ff;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #2c3e50;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px 0 8px;
+  font-size: 20px;
+  color: #74b9ff;
+}
+
+.card p {
+  font-size: 14px;
+  color: #dfe6e9;
+  padding: 0 15px 20px;
+  line-height: 1.5;
+}
+
+.card button {
+  background: #0984e3;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.card button:hover {
+  background: #74b9ff;
+  color: #000;
+}
+
+.list_games a {
+  text-align: center;
+  text-decoration: none;
+  color: #0984e3;
+  position: relative;
+  left: 430px;
+  top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.list_games a:hover {
+  color: #74b9ff;
+}
+
+/* Comment */
+
+/* ===== User Reviews Section ===== */
+.reviews-section {
+  background-color: #0b2239; /* Nền tối hơn Navbar để tạo sự khác biệt */
+  padding: 60px 0;
+  color: white;
+  text-align: center;
+}
+
+.reviews-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.reviews-header {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #74b9ff;
+  font-weight: 700;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+}
+
+.review-card {
+  background: #1f2837; /* Nền tối tương tự History/Games */
+  border-radius: 10px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 180px; /* Đảm bảo chiều cao tối thiểu cho đồng bộ */
+  display: flex;
+  flex-direction: column;
+}
+
+.review-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.reviewer-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #2c3e50;
+  padding-bottom: 10px;
+}
+
+.reviewer-name {
+  font-weight: 600;
+  font-size: 18px;
+  color: #0984e3;
+}
+
+.review-rating {
+  color: #ffc300; /* Màu vàng cho sao */
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.review-text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #dfe6e9;
+  flex-grow: 1;
+}
+
+/* Contact */
+
+/* ===== Contact Section ===== */
+.contact-section {
+  background-color: #1f2837; /* Nền đồng nhất với phần Games/History */
+  padding: 60px 0;
+  color: white;
+  text-align: center;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.contact-header {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #74b9ff;
+  font-weight: 700;
+}
+
+.contact-intro {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #dfe6e9;
+}
+
+.contact-form {
+  background: #2c3e50;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #74b9ff;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #0b2239;
+  border-radius: 6px;
+  background-color: #1f2837;
+  color: white;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #7f8c8d;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.send-btn {
+  width: 100%;
+  background: #0984e3;
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.send-btn:hover {
+  background: #74b9ff;
+  color: #000;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #0b2239; /* Nền tối hơn, tương tự Navbar */
+  color: white;
+  padding: 40px 60px;
+  font-size: 15px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-col {
+  width: 30%; /* Chiếm khoảng 1/3 */
+  margin-bottom: 30px;
+  min-width: 250px;
+}
+
+.footer-logo {
+  height: 40px; /* Nhỏ hơn logo Navbar */
+  margin-bottom: 15px;
+}
+
+.copyright-text {
+  color: #dfe6e9;
+  margin-top: 15px;
+}
+
+.footer-col h4 {
+  font-size: 18px;
+  color: #74b9ff;
+  margin-bottom: 20px;
+  font-weight: 600;
+  position: relative;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #dfe6e9;
+  transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #0984e3;
+}
+
+.social-links a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  background-color: #0984e3;
+  width: 40px; /* Tăng kích thước bao ngoài */
+  height: 40px; /* Tăng kích thước bao ngoài */
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  margin-right: 10px;
+  transition: background-color 0.3s;
+  font-size: 20px; /* Tăng kích thước icon */
+}
+/* Các style khác cho .social-links a:hover giữ nguyên */
+
+.social-links a:hover {
+  background-color: #74b9ff;
+  color: #000;
+}
+
+.contact-details {
+  margin-top: 20px;
+  color: #dfe6e9;
+}
+
+/* VIP */
+
+/* ===== Pricing/Subscription Section ===== */
+.pricing-section {
+  background-color: #0b2239; /* Nền tối, xen kẽ với các section khác */
+  padding: 80px 0;
+  color: white;
+  text-align: center;
+}
+
+.pricing-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.pricing-header {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #74b9ff;
+  font-weight: 700;
+}
+
+.pricing-intro {
+  font-size: 18px;
+  margin-bottom: 50px;
+  color: #dfe6e9;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.pricing-card {
+  background: #1f2837;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s;
+  border: 3px solid transparent;
+}
+
+.pricing-card:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.pricing-card.popular {
+  border-color: #0984e3; /* Màu viền nổi bật cho gói phổ biến */
+  background: #2c3e50; /* Nền tối hơn một chút */
+  transform: scale(1.05);
+}
+
+.pricing-card h3 {
+  font-size: 28px;
+  color: #0984e3;
+  margin-bottom: 20px;
+}
+
+.price {
+  font-size: 48px;
+  font-weight: 700;
+  color: #74b9ff;
+  margin-bottom: 10px;
+}
+
+.per-month {
+  font-size: 16px;
+  font-weight: 400;
+  color: #dfe6e9;
+}
+
+.description {
+  font-size: 16px;
+  color: #dfe6e9;
+  margin-bottom: 30px;
+  min-height: 40px;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.features-list li {
+  font-size: 16px;
+  padding: 8px 0;
+  border-bottom: 1px dashed #2c3e50;
+  color: #dfe6e9;
+}
+
+.features-list li:last-child {
+  border-bottom: none;
+}
+
+.select-btn {
+  display: inline-block;
+  width: 100%;
+  padding: 12px 25px;
+  background: #0984e3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.select-btn:hover {
+  background: #74b9ff;
+  color: #000;
+}
+
+.select-btn.current-plan {
+  background: #7f8c8d;
+  cursor: default;
+}
+
+.select-btn.current-plan:hover {
+  background: #7f8c8d;
+  color: white;
+}

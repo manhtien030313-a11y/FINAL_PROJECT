@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(90deg, #0b2239, #0984e3);
+}
+
+.head {
+    position: relative;
+    top: 300px;
+    text-align: center;
+}
+
+.back {
+    position: relative;
+    left: 525px;
+    top: 350px;
+    text-align: center;
+    height: 30px;
+    width: 200px;
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 30px;
+}
+
